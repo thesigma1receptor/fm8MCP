@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "fm8": {
+      "command": "node",
+      "args": [
+        "C:/fm8MCP/dist/server.js",
+        "--transport=stdio",
+        "--midi-port-name=fm8",
+        "--channel=1"
+      ]
+    }
+  }
+}

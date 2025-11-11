@@ -1,0 +1,25 @@
+# Source files (only ship compiled dist/)
+src/
+*.ts
+!*.d.ts
+tsconfig.json
+
+# Development
+.vscode/
+.idea/
+
+# Git
+.git/
+.gitignore
+
+# Documentation (optional - remove if you want to include)
+*.md
+!README.md
+
+# Tests
+test/
+*.test.js
+*.spec.js
+
+# CI/CD
+.github/
